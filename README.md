@@ -60,4 +60,4 @@ Titanic passenger data (the same dataset as the Kaggle Titanic competition), loa
 
 ## Author
 
-[Your name]
+Aryan Sharma
