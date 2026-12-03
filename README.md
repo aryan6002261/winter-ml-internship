@@ -52,7 +52,7 @@ Titanic passenger data (the same dataset as the Kaggle Titanic competition), loa
 2. Click **Runtime → Run all**.
 3. If seaborn is missing, run `%pip install seaborn` in a cell first.
 
-**Colab notebook:** [paste your Colab link here]
+**Colab notebook:** [Click Here](https://colab.research.google.com/drive/1vBnJo27pOeypuddBaJ6Urxl1GS-Fgnrk?usp=sharing)
 
 ## Article read
 
