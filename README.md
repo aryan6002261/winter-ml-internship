@@ -8,9 +8,9 @@ A machine learning internship project that uses the Titanic passenger dataset. S
 
 ## Progress
 - [x] Week 1: Explore a Dataset
-- [] Week 2: Prepare the Data
-- [] Week 3: Train Two Models
-- [] Week 4: Improve and Present
+- [ ] Week 2: Prepare the Data
+- [ ] Week 3: Train Two Models
+- [ ] Week 4: Improve and Present
 
 ---
 
