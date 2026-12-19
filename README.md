@@ -1,15 +1,15 @@
 # Titanic Survival Prediction (Winter ML Internship)
 
-*Status: Weeks 1-2 of 4 complete*
+*Status: Weeks 1-3 of 4 complete*
 
-A machine learning internship project that uses the Titanic passenger dataset. So far it covers exploring the data, then cleaning and preparing it for a model.
+A machine learning internship project that uses the Titanic passenger dataset. So far it covers exploring the data, preparing it, and training and comparing two models.
 
 **Tools:** Python, pandas, matplotlib, seaborn, scikit-learn, Google Colab
 
 ## Progress
 - [x] Week 1: Explore a Dataset
 - [x] Week 2: Prepare the Data
-- [ ] Week 3: Train Two Models
+- [x] Week 3: Train Two Models
 - [ ] Week 4: Improve and Present
 
 ---
@@ -57,6 +57,33 @@ A machine learning internship project that uses the Titanic passenger dataset. S
 **The 5 features I chose:** `sex`, `pclass`, `fare`, `age`, `family_size`.
 
 [Open the Week 2 notebook in Colab](https://colab.research.google.com/drive/16YNo7WmRGZfhhjUzh0RiSfx8XcYE4dQs?usp=sharing)
+
+## Week 3: Train Two Models
+
+**Goal:** build and compare models with scikit-learn.
+
+The target `survived` is a category, so this is a classification problem. Both models use the same 5 features and the same 80/20 split.
+
+- **Logistic Regression:** a simple, fast model that is easy to explain.
+- **Random Forest:** many decision trees combined (`n_estimators=200`, `max_depth=5` to limit overfitting).
+
+**Test set results**
+
+| Model | Accuracy | Precision | Recall | F1 score |
+|---|---|---|---|---|
+| Logistic Regression | 0.810 | 0.769 | 0.725 | 0.746 |
+| Random Forest | 0.804 | 0.804 | 0.652 | 0.720 |
+
+**Overfitting check**
+
+| Model | Train accuracy | Test accuracy | CV accuracy (5-fold) |
+|---|---|---|---|
+| Logistic Regression | 0.798 | 0.810 | 0.788 |
+| Random Forest | 0.860 | 0.804 | 0.819 |
+
+Logistic Regression is slightly better on test accuracy, F1 and survivor recall, and its train and test scores are almost equal. Random Forest has a larger train-test gap (mild overfitting) but the higher cross-validation score, so I carried it into Week 4 to tune further.
+
+[Open the Week 3 notebook in Colab](https://colab.research.google.com/drive/13RXAuXJpRSivkxFPJ2BlFCzmFYQA8eXn?usp=sharing)
 
 ---
 
